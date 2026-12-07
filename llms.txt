@@ -1,0 +1,9 @@
+# /Dr Ashar Afaq Dental | Implant | Aligners Clinics/
+
+Canonical Origin: https://haseeb-demo.github.io/dr-ashar-afaq-dental-implant-aligners-clinics
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/dr-ashar-afaq-dental-implant-aligners-clinics/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/dr-ashar-afaq-dental-implant-aligners-clinics/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/dr-ashar-afaq-dental-implant-aligners-clinics/robots.txt): Crawler rules and permissions.
